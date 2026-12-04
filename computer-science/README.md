@@ -9,8 +9,7 @@ Technical University.
 
 - **[Algorithm Design and Analysis](array-reversal.md)** — Java implementation, computational complexity, and performance analysis. Includes original 2016 coursework and a documented AI-assisted technical revision.
 - **[Artificial Intelligence](sudoku-solver.md)** — Sudoku solver design, constraint propagation, heuristic search, and backtracking. Includes original 2016 coursework and a documented AI-assisted technical revision with Mermaid diagrams.
-- **Distributed Network Architecture** — Requirements analysis,
-  network design, security, and disaster recovery.
+- **[Distributed Network Architecture](distributed-network-design.md)** — Requirements analysis, communication protocols, network architecture, disaster recovery, and infrastructure cost estimation. Original 2015 academic design presented as a fictional, vendor-neutral enterprise case study.
 - **Operating System Design** — Processor scheduling, concurrency,
   security risks, and mitigation strategies.
 
