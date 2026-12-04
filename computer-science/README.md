@@ -8,8 +8,7 @@ Technical University.
 ## Writing Samples
 
 - **[Algorithm Design and Analysis](array-reversal.md)** — Java implementation, computational complexity, and performance analysis. Includes original 2016 coursework and a documented AI-assisted technical revision.
-- **Artificial Intelligence** — Sudoku solver design and
-  problem-solving strategies.
+- **[Artificial Intelligence](sudoku-solver.md)** — Sudoku solver design, constraint propagation, heuristic search, and backtracking. Includes original 2016 coursework and a documented AI-assisted technical revision with Mermaid diagrams.
 - **Distributed Network Architecture** — Requirements analysis,
   network design, security, and disaster recovery.
 - **Operating System Design** — Processor scheduling, concurrency,
