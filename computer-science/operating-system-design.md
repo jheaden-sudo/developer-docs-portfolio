@@ -369,7 +369,7 @@ systems connected to virtual desktop systems.
 ### Bring Your Own Device (BYOD)
 
 Another innovation could be the use of “bring
-your own device” (BYOD) capabilities by the
+your own device” capabilities by the
 field agents.
 
 If agents could use mobile devices to register
