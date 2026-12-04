@@ -1,0 +1,31 @@
+# Computer Science and Software Engineering
+
+This section showcases technical writing and software engineering
+projects originally developed during my master's degree in Computer
+Science, with a concentration in Software Engineering, at Colorado
+Technical University.
+
+## Writing Samples
+
+- **Algorithm Design and Analysis** — Java implementation,
+  computational complexity, and performance analysis.
+- **Artificial Intelligence** — Sudoku solver design and
+  problem-solving strategies.
+- **Distributed Network Architecture** — Requirements analysis,
+  network design, security, and disaster recovery.
+- **Operating System Design** — Processor scheduling, concurrency,
+  security risks, and mitigation strategies.
+
+## Academic Background
+
+- Master of Science in Computer Science
+- Concentration: Software Engineering
+- Colorado Technical University
+- Graduated: June 2017
+- GPA: 3.87
+
+## About These Samples
+
+These projects originated as graduate-level coursework. Portfolio
+adaptations will retain relevant source citations, review technical
+accuracy, and exclude confidential or proprietary information.
