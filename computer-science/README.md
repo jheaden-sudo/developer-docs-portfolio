@@ -7,8 +7,7 @@ Technical University.
 
 ## Writing Samples
 
-- **Algorithm Design and Analysis** — Java implementation,
-  computational complexity, and performance analysis.
+- **[Algorithm Design and Analysis](array-reversal.md)** — Java implementation, computational complexity, and performance analysis. Includes original 2016 coursework and a documented AI-assisted technical revision.
 - **Artificial Intelligence** — Sudoku solver design and
   problem-solving strategies.
 - **Distributed Network Architecture** — Requirements analysis,
