@@ -1,19 +1,25 @@
 # In-Place Array Reversal Algorithm
 
-**Version 1.0 — Original Academic Writing (2016)**
+**Version 1.1 — Technical and Editorial Revision (December 2026)**
 
-> This writing sample preserves the original implementation
-> and analysis from my graduate coursework. Technical corrections
-> and editorial improvements will be documented in subsequent
-> versions.
+## Overview
+
+This project demonstrates an in-place order reversal algorithm
+implemented in Java. The algorithm takes an array of integers
+as input and reverses the order of its elements without
+allocating a second array.
+
+Originally developed in 2016, this project explores:
+
+- Algorithm design and implementation
+- Computational complexity
+- Memory efficiency
+- Empirical performance analysis
 
 ## Algorithm Prototype in Java
 
-This is a simple prototype version of an in-place order reversal
-algorithm implemented in Java. This algorithm will take as an
-input an array of integers and will reverse the order of the
-elements in the array, in place (essentially using only the
-memory in the array).
+The following implementation preserves my original 2016 Java
+code, including the original variable names and comments.
 
 ```java
 /**
@@ -71,12 +77,33 @@ public class swapArray {
 }// end class
 ```
 
-## Analyze Worst-Case Time Complexity and Space Complexity
+## How the Algorithm Works
 
-Here is my analysis of the time complexity and space complexity
-of my algorithm in the worst case.
+The algorithm exchanges elements at opposite ends of the
+array, progressing toward the midpoint.
 
-The algorithm is:
+For each iteration:
+
+1. Store the current element in a temporary variable.
+2. Replace the current element with the corresponding
+   element from the opposite end of the array.
+3. Assign the stored value to the opposite element.
+
+The algorithm terminates at the midpoint. If the array
+contains an odd number of elements, the middle element
+remains unchanged.
+
+### Expected Output
+
+```text
+Here is the original array: 1 2 3 4 5 6 7 8 9 10
+
+Here is the reversed array: 10 9 8 7 6 5 4 3 2 1
+```
+
+## Worst-Case Time and Space Complexity
+
+The core reversal algorithm is:
 
 ```java
 int len = jillArray.length;
@@ -91,52 +118,67 @@ for (int j = 0; j < len / 2; j++)
 
 ### Time Complexity
 
-Time Complexity: the number of steps for each line of code,
-and the total lines executed as a mathematical expression
-where n is the size of the input array. I followed the
-example of how to calculate this according to the Algorithm
-Analysis chapter of the textbook: Algorithm Design and
-Applications.
+Time complexity describes how the computational work
+required by an algorithm grows relative to the size
+of its input.
 
-| Algorithm code | Time complexity calculations for each line |
+Let n represent the number of elements in the array.
+
+| Operation | Frequency |
 | --- | --- |
-| `int len = jillArray.length;` | The length of the array is calculated (Constant = 1) |
-| `for (int j = 0; j < len / 2; j++){` | FOR loop – runs n times |
-| `int temp = jillArray[j];` | A temporary integer is created to hold an element of the array. This will happen once for every iteration, making it another Constant (1). |
-| `jillArray[j] = jillArray[len - j - 1];` | Value is assigned (C = 1) |
-| `jillArray[len - j - 1] = temp;` | Value is assigned (C = 1) |
+| Retrieve array length | Once |
+| Initialize loop counter | Once |
+| Evaluate loop condition | floor(n/2) + 1 |
+| Store temporary value | floor(n/2) |
+| Assign first element | floor(n/2) |
+| Assign second element | floor(n/2) |
+| Increment loop counter | floor(n/2) |
 
-Total:
+Each operation requires constant time. The number of
+iterations increases linearly with the size of the array.
 
-- (1 + 1 + 1) * (n)
-- = 3(n)
-- = O(n)
+Therefore, the time complexity is **O(n)**.
+
+The original analysis incorrectly described the loop as
+executing n times. It actually executes floor(n/2) times.
+This correction does not change the asymptotic complexity.
 
 ### Space Complexity
 
-Space complexity: an expression of the number of memory
-locations and components that are required for the algorithm
-in the worst case.
+Space complexity describes how memory requirements grow
+relative to input size.
 
-| Algorithm code | Space complexity calculations for each line |
+It is useful to distinguish between total space and
+auxiliary space.
+
+- **Total space:** Includes storage for the input array.
+- **Auxiliary space:** Additional memory required by the
+  algorithm, excluding the input array.
+
+| Component | Memory requirement |
 | --- | --- |
-| `int[] jillArray = {1,2,3,4,5,6,7,8,9,10};` | n ints |
-| `int len = jillArray.length;` | 1 int |
-| `for (int j = 0; j < len / 2; j++){` | 1 int |
-| `int temp = jillArray[j];` | 1 int |
-| `jillArray[j] = jillArray[len - j - 1];` | 0 |
-| `jillArray[len - j - 1] = temp;` | 0 |
+| Input array | n integers |
+| Array length | 1 integer |
+| Loop counter | 1 integer |
+| Temporary variable | 1 integer |
+| Element assignments | No additional array storage |
 
-Total: O(n)
+The total space complexity is **O(n)**.
 
-## Find and Plot True Runtime of Various Sizes of n
+The auxiliary space complexity is **O(1)** because the
+algorithm requires only a constant amount of additional
+memory regardless of the size of the input array.
 
-For the analysis of the runtime of my algorithm, I found an
-example of a timer in the O'Reilly Java Cookbook on page 776
-and modified it quite a bit. The author, Ian Darwin, also
-got a range of values for his timing tests, so I did not
-worry too much about getting different values when I ran
-the program and timed it.
+This is what makes the algorithm an in-place reversal.
+
+## Empirical Performance Analysis
+
+For the original runtime analysis, I found an example
+of a timer in the O'Reilly Java Cookbook on page 776
+and modified it for this experiment.
+
+The following code preserves my original timing
+implementation.
 
 ```java
 //Create a variable to hold the different values of n
@@ -170,35 +212,110 @@ float runTime3 = ((stop3 - start3) / 1000.00f);
 System.out.println("Time: " + runTime3);
 ```
 
-### Sizes of n
+### Measurement Units
 
-When I ran the program more than once, I got different timer
-values for each value of n.
+The Java `System.nanoTime()` method provides a
+high-resolution time source in nanoseconds.
 
-So, I ran the program 5 times and calculated and plotted
-the average time for each value of n.
+The original implementation divides the elapsed
+nanoseconds by 1,000, converting the result to
+microseconds.
 
-For n = 500, there was a consistent deviation of 10.868
-nanoseconds. For n=1500, the deviation was 33.81 nanoseconds.
-For n = 2500, the deviation was 52.526 nanoseconds.
+The original report incorrectly labeled these
+measurements as nanoseconds. The units have been
+corrected in this revision without altering the
+recorded numerical values.
 
-| Values of n | Range of time in nanoseconds | Average |
-| ---: | ---: | ---: |
-| 500 | 14.489 | 18.8186 |
-| | 15.094 | |
-| | 15.697 | |
-| | 23.456 | |
-| | 25.357 | |
-| 1500 | 42.866 | 54.941 |
-| | 43.469 | |
-| | 44.074 | |
-| | 67.62 | |
-| | 76.676 | |
-| 2500 | 70.035 | 93.4604 |
-| | 71.242 | |
-| | 87.544 | |
-| | 115.92 | |
-| | 122.561 | |
+### Experimental Results
+
+In the original experiment, I ran the program five
+times for each input size and calculated the average
+execution time.
+
+| Array size (n) | Trial 1 | Trial 2 | Trial 3 | Trial 4 | Trial 5 | Average |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 500 | 14.489 | 15.094 | 15.697 | 23.456 | 25.357 | 18.8186 |
+| 1500 | 42.866 | 43.469 | 44.074 | 67.620 | 76.676 | 54.9410 |
+| 2500 | 70.035 | 71.242 | 87.544 | 115.920 | 122.561 | 93.4604 |
+
+All measurements are expressed in microseconds (µs).
+
+### Measurement Variability
+
+The original report used the term deviation to
+describe the difference between the highest and
+lowest recorded measurements.
+
+The more precise statistical term is range.
+
+| Array size (n) | Range (µs) |
+| ---: | ---: |
+| 500 | 10.868 |
+| 1500 | 33.810 |
+| 2500 | 52.526 |
+
+### Interpretation and Limitations
+
+The historical results show an increase in average
+execution time as the input size increases. This
+observation is consistent with the theoretical
+O(n) time complexity.
+
+However, this experiment is illustrative rather
+than a rigorous performance benchmark.
+
+Potential influences include:
+
+- Java Virtual Machine (JVM) warm-up
+- Just-in-time (JIT) compilation
+- System resource utilization
+- Timing measurement overhead
+- Limited sample size
+
+A future revision could introduce a more controlled
+benchmarking methodology and additional test cases.
+
+The original experiment has not been repeated as
+part of version 1.1.
+
+## Technical and Editorial Review
+
+This revision addresses several issues identified
+during a review of the original academic material.
+
+| Original analysis | Revised analysis |
+| --- | --- |
+| Loop executes n times | Loop executes floor(n/2) times |
+| Space complexity expressed as O(n) | Distinguishes O(n) total space from O(1) auxiliary space |
+| Runtime labeled as nanoseconds | Runtime correctly labeled as microseconds |
+| Measurement variability called deviation | Measurement variability identified as range |
+| Empirical results presented without substantial qualification | Experimental limitations explicitly documented |
+
+The original implementation and recorded numerical
+measurements have been preserved.
+
+## Use of Generative AI
+
+Version 1.0 represents my original academic work
+from 2016, independently researched, written,
+coded, and tested without generative AI assistance.
+
+For version 1.1, I collaborated with OpenAI's
+ChatGPT (I call him Gary) to review the original material, identify
+technical inaccuracies, improve the organization,
+and refine the presentation for a contemporary
+developer audience.
+
+The original implementation, research, and
+experimental data remain my own work.
+
+This revision demonstrates how generative AI can
+support the maintenance and improvement of existing
+technical documentation while preserving the
+provenance of the source material.
+
+The author retains responsibility for reviewing
+and approving all proposed changes.
 
 ## References
 
@@ -210,9 +327,10 @@ Goodrich M.T. and Tamassia R. (2015).
 
 ## Version History
 
-| Version | Description |
-| --- | --- |
-| 1.0 | Original 2016 academic implementation and analysis, adapted to Markdown in December 2026. |
+| Version | Date | Description |
+| --- | --- | --- |
+| 1.0 | December 2026 | Original 2016 academic implementation and analysis, presented in Markdown without technical corrections. |
+| 1.1 | December 2026 | AI-assisted technical and editorial revision. Corrected complexity analysis, measurement units, and statistical terminology. Preserved original implementation and experimental data. |
 
 ## Academic Context
 
@@ -220,4 +338,5 @@ Goodrich M.T. and Tamassia R. (2015).
 - Institution: Colorado Technical University
 - Degree: Master of Science in Computer Science
 - Concentration: Software Engineering
+- Original project: 2016
 - Course grade: A
