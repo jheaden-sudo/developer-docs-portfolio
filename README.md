@@ -6,13 +6,13 @@ I'm a senior technical writer and content designer with more than 20 years of ex
 
 With a master's degree in Computer Science and a background in software engineering, I bring technical depth to developer documentation, API documentation, information architecture, and technical learning experiences.
 
-Because much of my professional work is proprietary, this portfolio showcases independently developed projects that demonstrate both my technical knowledge and my approach to documentation.
+Because much of my professional work is proprietary, this portfolio showcases original technical writing samples and a working software project that demonstrate my technical knowledge and approach to documentation.
 
 [Professional Résumé](resume.md) | [LinkedIn](https://www.linkedin.com/in/jill-h-0327427)
 
 ## Computer Science and Software Engineering
 
-These technical writing and software engineering projects originated as graduate-level coursework completed between 2015 and 2017, before the widespread adoption of generative AI.
+These technical writing samples originated as graduate-level coursework completed between 2015 and 2017, before the widespread adoption of generative AI.
 
 ### About These Samples
 
@@ -27,7 +27,7 @@ Portfolio adaptations retain relevant source citations, address technical accura
 
 ### Algorithm Design and Analysis
 
-This project examines the design and implementation of an in-place array reversal algorithm in Java. The accompanying documentation explains the algorithmic approach, evaluates computational complexity and memory efficiency, and analyzes performance characteristics.
+This document examines the design and implementation of an in-place array reversal algorithm in Java. It explains the algorithmic approach, evaluates computational complexity and memory efficiency, and analyzes performance characteristics.
 
 The original document demonstrates my ability to communicate software engineering concepts through technical analysis. The revised edition demonstrates how I approach technical review, editorial refinement, and documentation modernization using AI-assisted workflows.
 
@@ -36,7 +36,7 @@ The original document demonstrates my ability to communicate software engineerin
 
 ### Artificial Intelligence
 
-This project explores the conceptual design of an artificial intelligence agent capable of solving Sudoku puzzles. The documentation examines state-space representation, computational complexity, heuristic search, constraint propagation, and candidate elimination, and discusses backtracking as a potential problem-solving approach.
+This paper explores the conceptual design of an artificial intelligence agent capable of solving Sudoku puzzles. It examines state-space representation, computational complexity, heuristic search, constraint propagation, and candidate elimination, and discusses backtracking as a potential problem-solving approach.
 
 The original document demonstrates my understanding of classical artificial intelligence and my ability to communicate algorithmic concepts through structured technical analysis and pseudocode.
 
@@ -47,7 +47,7 @@ The revised edition incorporates technical and editorial refinements, including 
 
 ### Distributed Network Architecture
 
-This project examines the design of a distributed enterprise network, considering organizational requirements, communication protocols, infrastructure architecture, disaster recovery, and implementation costs.
+This design document describes a distributed enterprise network, considering organizational requirements, communication protocols, infrastructure architecture, disaster recovery, and implementation costs.
 
 The documentation demonstrates my ability to translate business and technical requirements into a structured architectural design while considering operational reliability and infrastructure planning.
 
@@ -57,9 +57,9 @@ Originally developed in 2015, this academic design is presented as a fictional, 
 
 ### Operating System Design
 
-This project examines operating system design considerations, including processor scheduling, concurrency mechanisms, environment isolation, and system security.
+This document evaluates operating system design considerations, including processor scheduling, concurrency mechanisms, environment isolation, and system security.
 
-The documentation explores technical design decisions alongside security risks and potential mitigation strategies. It demonstrates my ability to communicate complex system-level concepts and organize technical information around engineering requirements and design considerations.
+It explores technical design decisions alongside security risks and potential mitigation strategies, demonstrating my ability to communicate complex system-level concepts and organize technical information around engineering requirements and design considerations.
 
 Originally developed in 2015, this academic design is presented as a fictional, vendor-neutral enterprise case study.
 
@@ -69,7 +69,7 @@ Originally developed in 2015, this academic design is presented as a fictional, 
 
 The Improv API is a **functional REST API I built specifically for this portfolio**, combining my software engineering background with my experience teaching improvisational theater.
 
-The application provides programmatic access to a collection of improvisational theater games. By developing both the application and its accompanying documentation, I can demonstrate my ability to work directly with the technology I document, rather than relying exclusively on specifications or secondhand technical information.
+The application provides programmatic access to a collection of improvisational theater games. By developing both the application and its accompanying documentation, I demonstrate my ability to work directly with the technology I document, rather than relying exclusively on specifications or secondhand technical information.
 
 I developed and documented the API to demonstrate:
 
