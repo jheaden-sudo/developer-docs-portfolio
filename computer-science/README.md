@@ -12,11 +12,11 @@ Technical University.
   - [Original 2016 document (v1.0)](https://github.com/jheaden-sudo/developer-docs-portfolio/blob/273ef99/computer-science/array-reversal.md)
   - [AI-assisted revision (v1.1)](https://github.com/jheaden-sudo/developer-docs-portfolio/blob/988c63a/computer-science/array-reversal.md)
 
-- **[Artificial Intelligence](sudoku-solver.md)** — Sudoku
-  solver design, constraint propagation, heuristic search,
-  and backtracking. Includes original 2016 coursework and
-  a documented AI-assisted technical revision with Mermaid
-  diagrams.
+- **Artificial Intelligence** — Sudoku solver design,
+  constraint propagation, heuristic search, and backtracking.
+  The revised edition includes Mermaid diagrams.
+  - [Original 2016 document (v1.0)](https://github.com/jheaden-sudo/developer-docs-portfolio/blob/e33098b/computer-science/sudoku-solver.md)
+  - [AI-assisted revision (v1.1)](https://github.com/jheaden-sudo/developer-docs-portfolio/blob/c588d63/computer-science/sudoku-solver.md)
 
 - **[Distributed Network Architecture](distributed-network-design.md)** —
   Requirements analysis, communication protocols, network
