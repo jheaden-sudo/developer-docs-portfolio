@@ -1,5 +1,7 @@
 # Jill Headen | Technical Writing Portfolio
 
+[Professional Résumé](resume.md)
+
 **Senior Technical Writer | Developer Documentation | API Documentation**
 
 I'm a senior technical writer and content designer with more than 20 years of experience making complex software understandable.
