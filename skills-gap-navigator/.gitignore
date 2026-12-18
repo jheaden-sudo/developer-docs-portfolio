@@ -1,0 +1,28 @@
+# Downloaded O*NET databases
+/data/*
+/db_*.zip
+/occupation_data.json
+
+# Generated application output
+/output/*
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Development tool caches
+.ruff_cache/
+.pytest_cache/
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+Thumbs.db
+.DS_Store
